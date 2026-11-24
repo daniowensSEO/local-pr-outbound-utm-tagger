@@ -3,3 +3,6 @@
 composer.lock
 .DS_Store
 *.log
+
+# Password Pop-Up secrets (never in git)
+.keys/

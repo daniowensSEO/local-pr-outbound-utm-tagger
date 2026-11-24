@@ -9,8 +9,8 @@ name: Deploy to WordPress.org
 # checks that the header Version, the readme Stable tag and the class VERSION agree, that the commit
 # is on main, that a pushed tag still points at the commit this run tested, that the version is the
 # highest tag, and that it isn't already on WordPress.org and isn't older than a published release.
-# Needs repository secrets SVN_USERNAME and SVN_PASSWORD: the WP.org SVN password, not the account
-# password.
+# Needs the wporg environment secrets SVN_USERNAME and SVN_PASSWORD: the WP.org SVN password, not the
+# account password.
 
 on:
   push:
